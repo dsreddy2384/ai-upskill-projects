@@ -39,6 +39,11 @@ Never pitch the same idea twice. Check this file before pitching.
 | 2026-11-27 | Apple / Samsung Health data bridge | 15/25 | Health Hook and Samsung Health Bridge (free, open source), Health Auto Export (paid) |
 | 2026-11-27 | Ghost add-ons: welcome flows for API-created members; unsubscribe timeline | 13/25, 11/25 | Ghost shipping Automations weekly; Members > Activity already timestamps unsubscribes |
 | 2026-11-27 | Household medication reminders (people and pets) | not scored | HA integrations (217- and 103-post threads), Medisafe-type apps; needs medical sign-off |
+| 2026-11-29 | Gmail "Send as" migration helper for custom-domain senders | 17/25 | Proton Easy Switch, Fastmail, ImprovMX, SMTP2GO, Purelymail, Migadu, imado; Cloudflare could ship sending; users want free |
+| 2026-11-29 | Course-lab freshness checker (retired AI models break course code) | 16/25 | llm-model-deprecation, depdesk, model-rot, overllm (free), nbmake/nbval, Udemy Content Quality Dashboard; only learners complain, no creator asking to buy |
+| 2026-11-29 | Silent-failure monitor for freelancers' client n8n workflows | 15/25 | Healthchecks.io, Uptime Kuma, Cronitor; thread's own answer was "$0/month" for the page |
+| 2026-11-29 | CPAP / OSCAR data interpreter | 14/25 | Needs medical and regulatory sign-off; OSCAR free; volunteers on cpaptalk do it well |
+| 2026-11-29 | Per-client AI cost rebilling for automation freelancers | 13/25 | Per-client API keys, LLM proxies with per-key spend, HighLevel rebilling |
 
 ## Pain themes seen (count the weeks)
 
@@ -47,20 +52,20 @@ Never pitch the same idea twice. Check this file before pitching.
 | review-overload | 1 | 2026-11-17 |
 | untrusted-ai-tests | 1 | 2026-11-17 |
 | quota-and-cost | 1 | 2026-11-17 |
-| client-context | 1 | 2026-11-17 |
+| client-context | 2 ⚑ (2026-11-29: n8n freelancers on client credentials and handover records; weak, partly promotional posts) | 2026-11-17 |
 | agent-egress-secrets | 1 | 2026-11-17 |
 | agent-destroys-server | 1 | 2026-11-17 |
 | skill-drift | 1 | 2026-11-17 |
 | comprehension-loss | 1 | 2026-11-17 |
-| saas-acquisition-exit | 3 ⚑ (Harvest, Mailchimp, MileIQ; 2026-11-27: Harvest buyers choosing Toggl or Zebu) | 2026-11-25 |
-| app-redesign-backlash | 1 | 2026-11-25 |
+| saas-acquisition-exit | 4 ⚑ (Harvest, Mailchimp, MileIQ; 2026-11-27: Harvest buyers choosing Toggl or Zebu; 2026-11-29: Zebu still picking up Harvest leavers, plus the Gmail "Send as" forced exit) | 2026-11-25 |
+| app-redesign-backlash | 2 ⚑ (2026-11-29: AnkiMobile 26.10 under AnkiHub; LingQ 7.0 reader) | 2026-11-25 |
 | ai-training-plan-control | 1 | 2026-11-25 |
 | chargeback-evidence | 1 | 2026-11-25 |
 | supplier-price-rises | 1 | 2026-11-25 |
 | junk-signups | 1 (Ghost bot sign-up thread still active in November; same thread as run 2, so not counted as a new week) | 2026-11-25 |
 | ai-game-flood | 2 ⚑ (2026-11-27: AI clones of indie demos, GDevelop, Godot, HN; idea Clone Watch) | 2026-11-25 |
 | subscription-fatigue | 2 ⚑ (MileIQ price reviews) | 2026-11-25 |
-| community-tools-breaking | 2 ⚑ (2026-11-27: SmartThings ends free API tokens 2026-12-15) | 2026-11-25 |
+| community-tools-breaking | 3 ⚑ (2026-11-27: SmartThings ends free API tokens 2026-12-15; 2026-11-29: WaniKani vs Wanilog thread, 311 likes; WK userscripts broken) | 2026-11-25 |
 | pm-oversight-remote-owner | 1 | 2026-11-26 |
 | small-landlord-software | 1 | 2026-11-26 |
 | diy-ai-food-log | 1 | 2026-11-26 |
@@ -69,6 +74,11 @@ Never pitch the same idea twice. Check this file before pitching.
 | health-data-lockout | 1 | 2026-11-27 |
 | newsletter-onboarding-gap | 1 | 2026-11-27 |
 | newsletter-unsub-tracking | 1 | 2026-11-27 |
+| gmail-send-as-shutdown | 1 | 2026-11-29 |
+| course-lab-rot | 1 (related to skill-drift from run 1: model churn breaks artefacts) | 2026-11-29 |
+| client-workflow-silent-failure | 1 | 2026-11-29 |
+| ai-cost-rebilling | 1 | 2026-11-29 |
+| cpap-data-interpretation | 1 | 2026-11-29 |
 
 ## Sources: what works from the cloud environment
 
@@ -85,7 +95,11 @@ Never pitch the same idea twice. Check this file before pitching.
 | Discourse forums added 2026-11-27 | Work: forum.gdevelop.io, forum.defold.com, forums.unrealengine.com, community.gamedev.tv, forum.cursor.com, forum.babylonjs.com, forum.playcanvas.com, forum.cocos.org, forum.heroiclabs.com, discourse.mcneel.com, community.open-emr.org (clinic side). Quiet: www.ketogenicforums.com. **403**: forum.tudiabetes.org. No answer: ~60 health/fitness hosts (Tidepool, diabetes.org.uk, Beyond Type 1, S4ME, Examine, Stronger by Science, MacroFactor, Boostcamp, Liftosaur, apneaboard, Agingcare, SimplePractice, Jane, Healthie, Strava, Polar, Coros, Suunto, Whoop, Ultrahuman, Eight Sleep, Levels, ZOE, Function, InsideTracker, Beehiiv, Substack, Kit, Buttondown, MailerLite, listmonk) |
 | Apple App Store review feed | 2026-11-27: MyChart, page 1, one attempt, empty. Third night of failure; treat as closed |
 | WebSearch / WebFetch | WebSearch works for news and competitor discovery. WebFetch opens howtomarketagame.com, indietooling.com, clonereport.com (via curl); 403 from tweaktown.com and esports.gg |
-| Reddit, Trustpilot, Product Hunt, X, G2 | Blocked (not retested tonight) |
+| Reddit, Trustpilot, Product Hunt, X, G2 | Blocked (not retested since 2026-11-25) |
+| Discourse forums added 2026-11-29 | Work: community.deeplearning.ai (learner complaints about broken labs), forum.lingq.com, community.n8n.io (**low quality**: idea-validation and promotional posts), discuss.huggingface.co, community.make.com, forum.uipath.com, forum.audacityteam.org. No answer or not Discourse: Codecademy, Kajabi (403), Teachable, Thinkific, Circle, Podia, Toggl, FreshBooks, Bonsai, Duolingo, Memrise, Khan Academy, DataCamp, fast.ai, Moodle, Canvas, Notion, Upwork, Fiverr, Gumroad, Kit, Descript, Figma, Webflow, Zapier, Squarespace (403) |
+| **cpaptalk.com (phpBB), new 2026-11-29** | **Works**: first readable consumer-health source. Forum list `viewforum.php?f=1`; topics `viewtopic.php?t=<id>`; posts sit in `<div id="p<id>" class="post`. apneaboard.com 403. forum.diabetes.org.uk answers 200 at the root but subpages came back empty |
+| GitHub issue search | 2026-11-29: search works; **direct `/repos/...` calls are refused by the session proxy for repositories outside the owner's**. Fetch issue bodies through search (`repo:<owner>/<name> is:issue <terms>`) |
+| Google Play pages | Return 200 (MyFitnessPal); reviews not parsed yet |
 
 ## Niches
 
@@ -93,3 +107,4 @@ Run 1 (2026-11-17): AI / developer tools.
 Run 2 (2026-11-25): real estate, gaming, health, nutrition, fitness, productivity while driving, newsletters, AI / developer tools, education, creator / freelancer. No readable evidence yet for real estate, health, nutrition or driving.
 Run 3 (2026-11-26): real estate (deep, BiggerPockets), driving (MileIQ reviews), nutrition (light, HN only). **Health still has no readable evidence**; make it next run's first niche, with gaming or newsletters as the second.
 Run 4 (2026-11-27): health (attempted first; only Home Assistant / MPU hobbyist evidence, no consumer patient source), gaming (deep: GDevelop, Godot, Unreal, HN), newsletters (Ghost forum, HN; thin). **Health still lacks a consumer source.** Next run: education / upskilling and creator / freelancer tools (the Harvest exit keeps recurring), plus one more attempt at a health source from the open question in market-map.md.
+Run 5 (2026-11-29): education / upskilling (DeepLearning.AI, Anki, WaniKani, LingQ, GitHub course repos), creator / freelancer (HN, MPU, n8n forum), health retry (**cpaptalk.com works**). No idea reached 18/25. Next run: **nutrition and driving** (still thin; try Google Play review pages, which return 200) and real estate (BiggerPockets, last read 2026-11-26), plus whether course *creators* would pay (open question in market-map.md).
