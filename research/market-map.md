@@ -209,3 +209,37 @@ Ideas and scores are in `ideas/2026-11-29.md`. Labels: **primary** = read on the
 ## Open question for the next run
 
 **Will course creators, rather than learners, pay to keep their code labs working?** Tonight's evidence is learners who are blocked plus instructors who built their own checks. I found no course creator asking to buy a tool. Next run, try the Maven and Teachable creator communities (neither answered as Discourse tonight) and HN with narrower queries ("my course" with "deprecated", "students can't run").
+
+---
+
+# Run 6 additions (2026-12-06): real estate, nutrition, productivity while driving
+
+Ideas and scores are in `ideas/2026-12-06.md`. Labels as before: **primary**, **secondary**, **unverified**. The full nutrition and driving notes (market, theme scores, sources) are in `notes/2026-12-06-*.md`. The short version is below.
+
+## What changed
+
+- **Real estate (short-term rentals): Vrbo automatically enrolled hosts in "Rate Match"; the opt-out deadline is 15 December.** Vrbo lowers a listing's nightly rate to match a cheaper rate it finds for the same listing on another site (secondary, [Skift 2026-12-03](https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/)). Hosts on BiggerPockets say it overrides PriceLabs and stacks on top of their own discounts, and most of them opted out (primary owner posts, [thread](https://www.biggerpockets.com/forums/530/topics/1322398-vrbo-opting-us-in-to-rate-matching-deadline-dec-16th), 16+ posts). This is the second time in 2026 that Vrbo has auto-enrolled hosts: Members Only Deals moved to auto-enrolment in September (secondary, [Rental Scale-Up](https://www.rentalscaleup.com/vrbo-members-only-deals-auto-enrollment/)).
+- **Real estate (US tax): the 1099-NEC and 1099-MISC reporting threshold rises from $600 to $2,000 for payments made in 2026**, under the One Big Beautiful Bill Act. It is indexed to inflation from 2027. 1099-K reverts to $20,000 and 200 transactions (secondary, [Patriot Software](https://www.patriotsoftware.com/blog/accounting/1099-reporting-threshold/), [CPA Practice Advisor](https://cpapracticeadvisor.com/2025/07/30/one-big-beautiful-bill-act-changes-1099-thresholds/165863/)). Small landlords are discussing it in the W-9 thread on BiggerPockets ([thread](https://www.biggerpockets.com/forums/48/topics/1323006-do-you-collect-w-9s-from-your-contractors)).
+- **Real estate (funding):** Re-Leased (commercial property management) raised a US$120M Series C led by FTV Capital to build agentic AI, announced 2026-12-02 (secondary, [CRE Daily](https://www.credaily.com/?p=226194)). HappyCo bought Banner Technologies (capex software) on 2026-10-29 (secondary, [Dealroom](https://dealroom.co/news/168081-happyco-buys-banner-technologies-to-link-maintenance-and-capex-for-multi/)). Money keeps going to large operators, not small landlords.
+- **Real estate (AI risk):** "Woman evicted after landlord's AI assistant told her she could delay rent" reached 235 points and 185 comments on HN (primary, [HN](https://news.ycombinator.com/item?id=50673521)). Expect landlords to grow more wary of AI tools that talk to tenants.
+- **Nutrition:** Noom and Novo Nordisk now sell Wegovy (pill from "$149 per month, plus cost of care") through Noom, with a GLP-1 Companion at $29 for the first month (primary vendor release, 2026-12-01, [link](https://manilatimes.net/2026/12/01/tmt-newswire/globenewswire/noom-and-novo-collaborate-to-bring-obesity-treatments-to-nooms-integrated-care-platform/2481049)). Nutritics bought Parsley Software (B2B recipe costing and allergens, 2026-11-16, primary release, [link](https://www.manilatimes.net/2026/11/16/tmt-newswire/globenewswire/nutritics-accelerates-us-expansion-with-acquisition-of-kitchen-management-platform-parsley-software/2471089)). MyFitnessPal's November releases were bug fixes only, and its Black Friday offer was 25% off Premium (primary, [MFP forum](https://community.myfitnesspal.com/en/discussion/10968694/app-info-myfitnesspal-release-roundup-november-2026)). Two indie endurance-fueling apps, Ridevance and Glycogo, launched in the TrainerRoad forum. Fuelin added ChatGPT meal plans over MCP (unverified, user reports).
+- **Driving:** the Gemini app began a global rollout on Apple CarPlay on 2026-11-11, so ChatGPT, Claude and Gemini now all have CarPlay voice apps (secondary, [9to5Google](https://9to5google.com/2026/11/11/gemini-app-carplay/)). Gemini proactive suggestions are coming "soon" to Android Auto, on Pixel only (secondary, [9to5Google](https://9to5google.com/2026/11/11/android-auto-gemini-intelligence-pixel/)). Android Auto still blocks third-party chatbots (secondary). Developers are filing "talk to my coding agent from the car" issues ([claude-code #108890](https://github.com/anthropics/claude-code/issues/108890), 21 reactions). At least six indie voice bridges exist (DashVox, Happy, CodeVibe, KoeCode, Paseo, Grassline). A new Uber Pro launched in Australia and New Zealand on 2026-11-19 (unverified). I found no change to mileage-app pricing.
+
+## Growing
+
+- Indie apps for **voice from the car to agents and the home**: coding-agent voice bridges, and four or more new Home Assistant Android Auto apps this month.
+- GLP-1 "companion" bundles from the big nutrition apps, now **free or bundled**, so a standalone GLP-1 nutrition app has no room on price.
+- People running their own **ChatGPT/MCP nutrition stacks** (TrainerRoad and HN users). This is a signal, not a market: they pay the model maker, not an app.
+
+## Under pressure
+
+- **Small STR hosts versus the OTAs**: auto-enrolment, Airbnb Trust & Safety suspensions that run for weeks ([thread](https://www.biggerpockets.com/forums/530/topics/1322711-games-airbnb-plays)), and duplicate-listing blocks after a purchase.
+- **MyFitnessPal**: bug-fix-only releases, a confusing promo, and a reported sale process earlier in the year (secondary).
+
+## Data-quality warning (BiggerPockets)
+
+BiggerPockets is worse than on 2026-11-26. Most new threads in Managing Your Property are **founder discovery posts** ("how do you track…", "what does it cost you…"), and many replies read as AI-written. Several repliers sign off with brokerages, or disclose a tool they built (Hello Hosty, yunobuild, a GPS photo-proof tool). One poster, Richard L. Mason, ran discovery in both the PM-statement-error thread and the 2 a.m. call thread. **Treat this as a possible competitor to PMA Watch**, and quote only owners describing their own property.
+
+## Open question for the next run
+
+**Is there any buyer-side source for dietitians, nutrition coaches or field sales and trades drivers?** Their communities are login-only (dietitians), or no evidence turned up at all (field sales, trades). Without them, the B2B side of nutrition and driving can't be assessed. Next try: public Discourse/Vanilla forums for practice-management tools (Healthie, Practice Better, That Clean Life) and trade forums (contractortalk.com, HVAC-Talk).

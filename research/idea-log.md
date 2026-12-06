@@ -44,6 +44,15 @@ Never pitch the same idea twice. Check this file before pitching.
 | 2026-11-29 | Silent-failure monitor for freelancers' client n8n workflows | 15/25 | Healthchecks.io, Uptime Kuma, Cronitor; thread's own answer was "$0/month" for the page |
 | 2026-11-29 | CPAP / OSCAR data interpreter | 14/25 | Needs medical and regulatory sign-off; OSCAR free; volunteers on cpaptalk do it well |
 | 2026-11-29 | Per-client AI cost rebilling for automation freelancers | 13/25 | Per-client API keys, LLM proxies with per-key spend, HighLevel rebilling |
+| 2026-12-06 | Voice access to AI coding agents from the car | 17/25 | DashVox (CarPlay), Happy, CodeVibe, KoeCode, Paseo, Grassline, HeyAtom; ChatGPT, Claude and Gemini CarPlay apps; model makers one feature away |
+| 2026-12-06 | Venmo / Zelle / check rent matcher for small landlords | 15/25 | Baselane, RentRedi, TurboTenant, Stessa; "hundreds of" PM apps; the only gap claim came from a promoter |
+| 2026-12-06 | OTA settings watchdog for STR hosts (Vrbo Rate Match, auto-enrolment) | 14/25 | One-time opt-out; PriceLabs, Hospitable, OwnerRez guidance; no OTA API for a solo developer |
+| 2026-12-06 | Maintenance close-out / vendor proof of work for small landlords | 14/25 | Latchel, Buildium, Property Meld, a forum member's own GPS photo-proof tool |
+| 2026-12-06 | Endurance fueling planner | 16/25 | Fuelin, Hexis, FoodCoach, plus Ridevance and Glycogo launched this month |
+| 2026-12-06 | Multi-condition / renal diet planner | 15/25 | **Needs medical sign-off**; Nourish, Fay (RDs on insurance); 8+ kidney-diet apps |
+| 2026-12-06 | Adaptive calorie targets; logging-adherence coach | 15/25 | MacroFactor; Noom, WeightWatchers |
+| 2026-12-06 | Home Assistant control from Android Auto / CarPlay | 15/25 | Official HA app plus HomeCar, CarHA, HA Automotive, Car Bridge |
+| 2026-12-06 | Cost-per-mile / vehicle expense tracker for drivers | 14/25 | Crowded; next to the mileage tracker killed 2026-11-26 |
 
 ## Pain themes seen (count the weeks)
 
@@ -64,11 +73,11 @@ Never pitch the same idea twice. Check this file before pitching.
 | supplier-price-rises | 1 | 2026-11-25 |
 | junk-signups | 1 (Ghost bot sign-up thread still active in November; same thread as run 2, so not counted as a new week) | 2026-11-25 |
 | ai-game-flood | 2 ⚑ (2026-11-27: AI clones of indie demos, GDevelop, Godot, HN; idea Clone Watch) | 2026-11-25 |
-| subscription-fatigue | 2 ⚑ (MileIQ price reviews) | 2026-11-25 |
+| subscription-fatigue | 3 ⚑ (MileIQ price reviews; 2026-12-06: MyFitnessPal Premium vs Premium+ billing confusion) | 2026-11-25 |
 | community-tools-breaking | 3 ⚑ (2026-11-27: SmartThings ends free API tokens 2026-12-15; 2026-11-29: WaniKani vs Wanilog thread, 311 likes; WK userscripts broken) | 2026-11-25 |
-| pm-oversight-remote-owner | 1 | 2026-11-26 |
-| small-landlord-software | 1 | 2026-11-26 |
-| diy-ai-food-log | 1 | 2026-11-26 |
+| pm-oversight-remote-owner | 2 ⚑ (2026-12-06: 16+ post BiggerPockets thread on PM statement errors; owners say the check takes "five minutes"; a likely competitor is doing discovery) | 2026-11-26 |
+| small-landlord-software | 2 ⚑ (2026-12-06: books for 1–5 doors, spreadsheet keeps winning; rent matching across Venmo/Zelle) | 2026-11-26 |
+| diy-ai-food-log | 2 ⚑ (2026-12-06: TrainerRoad and HN users moving nutrition into ChatGPT/MCP; Fuelin, BasalFit MCP) | 2026-11-26 |
 | smart-home-handover | 1 | 2026-11-27 |
 | digital-estate-chaos | 1 | 2026-11-27 |
 | health-data-lockout | 1 | 2026-11-27 |
@@ -79,6 +88,21 @@ Never pitch the same idea twice. Check this file before pitching.
 | client-workflow-silent-failure | 1 | 2026-11-29 |
 | ai-cost-rebilling | 1 | 2026-11-29 |
 | cpap-data-interpretation | 1 | 2026-11-29 |
+| ota-overrides-host-settings | 1 | 2026-12-06 |
+| ota-account-lockout | 1 | 2026-12-06 |
+| p2p-rent-reconciliation | 1 | 2026-12-06 |
+| maintenance-closeout | 1 | 2026-12-06 |
+| voice-agent-while-driving | 1 (related to AI / developer tools; 21-reaction claude-code issue) | 2026-12-06 |
+| smart-home-control-in-car | 1 | 2026-12-06 |
+| rideshare-toll-reimbursement | 1 (watch) | 2026-12-06 |
+| vehicle-expense-tracking | 1 | 2026-12-06 |
+| endurance-fueling-plans | 1 | 2026-12-06 |
+| multi-condition-diet-planning ⚕ | 1 | 2026-12-06 |
+| renal-diet-tracking ⚕ | 1 | 2026-12-06 |
+| adaptive-calorie-targets | 1 | 2026-12-06 |
+| logging-adherence | 1 | 2026-12-06 |
+| challenge-group-spreadsheets | 1 | 2026-12-06 |
+| dietitian-client-recipe-sharing | 1 (only B2B nutrition signal) | 2026-12-06 |
 
 ## Sources: what works from the cloud environment
 
@@ -99,7 +123,12 @@ Never pitch the same idea twice. Check this file before pitching.
 | Discourse forums added 2026-11-29 | Work: community.deeplearning.ai (learner complaints about broken labs), forum.lingq.com, community.n8n.io (**low quality**: idea-validation and promotional posts), discuss.huggingface.co, community.make.com, forum.uipath.com, forum.audacityteam.org. No answer or not Discourse: Codecademy, Kajabi (403), Teachable, Thinkific, Circle, Podia, Toggl, FreshBooks, Bonsai, Duolingo, Memrise, Khan Academy, DataCamp, fast.ai, Moodle, Canvas, Notion, Upwork, Fiverr, Gumroad, Kit, Descript, Figma, Webflow, Zapier, Squarespace (403) |
 | **cpaptalk.com (phpBB), new 2026-11-29** | **Works**: first readable consumer-health source. Forum list `viewforum.php?f=1`; topics `viewtopic.php?t=<id>`; posts sit in `<div id="p<id>" class="post`. apneaboard.com 403. forum.diabetes.org.uk answers 200 at the root but subpages came back empty |
 | GitHub issue search | 2026-11-29: search works; **direct `/repos/...` calls are refused by the session proxy for repositories outside the owner's**. Fetch issue bodies through search (`repo:<owner>/<name> is:issue <terms>`) |
-| Google Play pages | Return 200 (MyFitnessPal); reviews not parsed yet |
+| **Vanilla forums (new 2026-12-06)** | **Work**: forums.cronometer.com and community.myfitnesspal.com run Vanilla, not Discourse. The public `/api/v2/discussions` (with date filter) and `/api/v2/comments` answer. This overturns the earlier "no answer" for Cronometer |
+| Google Play review pages (2026-12-06) | **Parsable**: reviews sit in the `ds:10` data blob, about 20 "most relevant" per app. Few fall inside a 30-day window (MyFitnessPal newest was August); MacroFactor and Gridwise had some |
+| Apple App Store review feed (2026-12-06) | Returned 200 with zero reviews for all 4 apps tried. **Fourth night of failure: closed** |
+| Driver forums (new 2026-12-06) | **Work**: uberpeople.net (XenForo, `/posts/<id>/`), thetruckersreport.com. Tesla Motors Club 403. Jellyfin and Audiobookshelf forums: no answer. Plex and AntennaPod Discourse work |
+| Other Discourse forums added 2026-12-06 | Work: world.openfoodfacts.org forum, T-Nation, GoActuary. Dietitian communities are login-only. Diabetes UK is not Discourse |
+| BiggerPockets (2026-12-06) | Still works, but **quality falling**: mostly founder discovery posts and AI-written replies. Quote owners describing their own property only |
 
 ## Niches
 
@@ -108,3 +137,4 @@ Run 2 (2026-11-25): real estate, gaming, health, nutrition, fitness, productivit
 Run 3 (2026-11-26): real estate (deep, BiggerPockets), driving (MileIQ reviews), nutrition (light, HN only). **Health still has no readable evidence**; make it next run's first niche, with gaming or newsletters as the second.
 Run 4 (2026-11-27): health (attempted first; only Home Assistant / MPU hobbyist evidence, no consumer patient source), gaming (deep: GDevelop, Godot, Unreal, HN), newsletters (Ghost forum, HN; thin). **Health still lacks a consumer source.** Next run: education / upskilling and creator / freelancer tools (the Harvest exit keeps recurring), plus one more attempt at a health source from the open question in market-map.md.
 Run 5 (2026-11-29): education / upskilling (DeepLearning.AI, Anki, WaniKani, LingQ, GitHub course repos), creator / freelancer (HN, MPU, n8n forum), health retry (**cpaptalk.com works**). No idea reached 18/25. Next run: **nutrition and driving** (still thin; try Google Play review pages, which return 200) and real estate (BiggerPockets, last read 2026-11-26), plus whether course *creators* would pay (open question in market-map.md).
+Run 6 (2026-12-06): real estate (BiggerPockets, deep), nutrition (Cronometer/MFP Vanilla APIs, TrainerRoad, Google Play), productivity while driving (GitHub, uberpeople.net, truckers, HA). **No idea reached 18/25 for the second run in a row.** Next run: gaming and newsletters (last covered 2026-11-27), plus AI / developer tools (last deep run 2026-11-17). Also retry a buyer-side source for dietitians and field trades (open question in market-map.md).
