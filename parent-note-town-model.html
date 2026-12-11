@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Town model project update</title>
+<meta name="claude:search" content="A short note for parents summarising who is building which part of a children's model town project. Lists each child's piece: mountain and river, water filtration and pipeline, shopping complex with solar panels, and fields with factories. Includes a copy button to paste the note into a message.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a24);--ink:light-dark(#14202b,#e8f0f5);--band:light-dark(#2f7fb5,#1d4f72);--soft:light-dark(#eef5fa,#16293a);--acc:light-dark(#2f8a4c,#6fcf8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:40px 20px 32px}
+main,header>div{max-width:720px;margin:0 auto}
+main{padding:24px 20px 48px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:0 0 10px;font-weight:800}
+header p{margin:0;opacity:.92}
+ul{list-style:none;padding:0;margin:20px 0}
+li{background:var(--soft);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+li b{display:block;font-size:19px}
+.st{color:var(--acc);font-weight:700;font-size:14px}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 20px;border:0;border-radius:10px;background:var(--band);color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+small{display:block;margin-top:24px;opacity:.75;font-size:14px}
+</style></head><body>
+<header><div><h1>Our model town is taking shape</h1><p>Hi parents, here is who is building what for the town project.</p></div></header>
+<main>
+<ul id="list"></ul>
+<p>Thank you for your support at home. If your child needs supplies for their part, please check in with them this week.</p>
+<button id="copy">Copy note as text</button> <span id="msg" aria-live="polite"></span>
+</main>
+<script>{
+const items=[
+["Ani","The mountain and the river.",""],
+["Amira and Daniel","The water filtration system at the end of the river, plus a pipeline running to Lake Superior.",""],
+["Myra","The shopping complex with solar panels on the roof, and inside it entertainment (a movie theatre and an arcade) and restaurants.","Still to start"],
+["Milan","The farm fields and two production units (factories).","Still to build"]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML=items.map(([n,t,s])=>`<li><b>${esc(n)}</b>${esc(t)}${s?` <span class="st">${esc(s)}</span>`:''}</li>`).join('');
+const text="Hi parents,\n\nHere is a quick update on the model town project and who is building what:\n\n"+items.map(([n,t,s])=>`- ${n}: ${t}${s?` (${s.toLowerCase()})`:''}`).join('\n')+"\n\nThank you for your support at home. If your child needs supplies for their part, please check in with them this week.";
+document.getElementById('copy').addEventListener('click',async()=>{const m=document.getElementById('msg');try{await navigator.clipboard.writeText(text);m.textContent='Copied.'}catch(e){m.textContent='Copy not allowed here; select the text above instead.'}});
+}</script>
+</body></html>
